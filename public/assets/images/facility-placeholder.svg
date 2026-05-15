@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="260" viewBox="0 0 400 260">
+  <rect width="400" height="260" fill="#efefea" rx="8"/>
+  <!-- Comic dots pattern -->
+  <pattern id="dots" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+    <circle cx="10" cy="10" r="1.5" fill="#1a1a2e" opacity="0.06"/>
+  </pattern>
+  <rect width="400" height="260" fill="url(#dots)"/>
+  <!-- Building outline -->
+  <rect x="120" y="80" width="160" height="110" fill="none" stroke="#1a1a2e" stroke-width="3" rx="4"/>
+  <!-- Roof -->
+  <polygon points="100,80 200,30 300,80" fill="#fef3c7" stroke="#1a1a2e" stroke-width="3"/>
+  <!-- Door -->
+  <rect x="176" y="145" width="48" height="45" fill="white" stroke="#1a1a2e" stroke-width="2" rx="3"/>
+  <!-- Windows -->
+  <rect x="135" y="100" width="36" height="30" fill="#dbeafe" stroke="#1a1a2e" stroke-width="2" rx="2"/>
+  <rect x="229" y="100" width="36" height="30" fill="#dbeafe" stroke="#1a1a2e" stroke-width="2" rx="2"/>
+  <!-- Cross lines on windows -->
+  <line x1="153" y1="100" x2="153" y2="130" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="135" y1="115" x2="171" y2="115" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="247" y1="100" x2="247" y2="130" stroke="#1a1a2e" stroke-width="1.5"/>
+  <line x1="229" y1="115" x2="265" y2="115" stroke="#1a1a2e" stroke-width="1.5"/>
+  <!-- Door knob -->
+  <circle cx="216" cy="170" r="3" fill="#1a1a2e"/>
+  <!-- Ground line -->
+  <line x1="80" y1="190" x2="320" y2="190" stroke="#1a1a2e" stroke-width="2.5"/>
+  <!-- Speech bubble -->
+  <rect x="240" y="40" width="130" height="40" rx="10" fill="white" stroke="#1a1a2e" stroke-width="2"/>
+  <polygon points="255,80 265,80 260,92" fill="white" stroke="#1a1a2e" stroke-width="2"/>
+  <polygon points="256,79 264,79 260,88" fill="white"/>
+  <text x="256" y="57" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1a1a2e">No Image</text>
+  <text x="250" y="72" font-family="Arial, sans-serif" font-size="10" fill="#6b7280">Upload one! 📸</text>
+</svg>
